@@ -83,18 +83,4 @@ npx tailwindcss -i ./static/src/input.css -o ./static/css/style.css --watch
 
 ---
 
-## 🤝 Contributing
 
-Pull requests are welcome!  
-If you'd like to make major changes, please open an issue first to discuss what you’d like to improve.
-
----
-
-## 🧾 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-### 🌟 Star this repo if you like it!
-It helps others discover the project and keeps me motivated to improve it. 🚀
